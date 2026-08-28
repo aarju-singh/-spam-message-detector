@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Spam Message Detector</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">🛡️</div>
+
+            <h1>Spam Message Detector</h1>
+
+            <p>
+                Check whether a message is safe, suspicious, or spam.
+            </p>
+        </header>
+
+
+        <!-- Main Card -->
+        <div class="card">
+
+            <label for="message">
+                Enter your message
+            </label>
+
+            <textarea
+                id="message"
+                maxlength="1000"
+                placeholder="Type or paste your message here..."
+            ></textarea>
+
+            <div class="character-count">
+                <span id="charCount">0</span>/1000
+            </div>
+
+
+            <!-- Buttons -->
+            <div class="buttons">
+
+                <button id="checkBtn" class="check-btn">
+                    🔍 Check Message
+                </button>
+
+                <button id="clearBtn" class="clear-btn">
+                    🗑️ Clear
+                </button>
+
+            </div>
+
+
+            <!-- Result -->
+            <div id="result" class="result hidden">
+
+                <div id="resultIcon" class="result-icon">
+                    🔍
+                </div>
+
+                <div>
+                    <h2 id="resultTitle">
+                        Result
+                    </h2>
+
+                    <p id="resultText">
+                        Analysis result will appear here.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Score -->
+            <div id="scoreBox" class="score-box hidden">
+
+                <div class="score-header">
+
+                    <span>Spam Score</span>
+
+                    <strong id="score">
+                        0%
+                    </strong>
+
+                </div>
+
+                <div class="progress-container">
+                    <div id="progressBar"></div>
+                </div>
+
+            </div>
+
+
+            <!-- Warning Signs -->
+            <div id="warnings" class="warnings hidden">
+
+                <h3>
+                    ⚠️ Warning Signs
+                </h3>
+
+                <ul id="warningList"></ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- Examples -->
+        <section class="examples">
+
+            <h2>Try an Example</h2>
+
+            <div class="example-container">
+
+                <button id="spamExample" class="example spam-example">
+                    🎁 Congratulations! You won $1000!
+                    Click here now to claim your free prize!
+                </button>
+
+                <button id="safeExample" class="example safe-example">
+                    💬 Hey, are we still meeting for lunch tomorrow?
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            <p>
+                Built with HTML, CSS & JavaScript
+            </p>
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
